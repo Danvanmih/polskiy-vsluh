@@ -1,7 +1,7 @@
 {
   "channelId": "UCVyi18vZGibg4Uu4zlBHTIA",
   "channelUrl": "https://www.youtube.com/@polskij-wsluh",
-  "updatedAt": "2026-11-29T02:12:29.172568+00:00",
+  "updatedAt": "2026-11-29T10:35:12.331738+00:00",
   "source": "youtube-data-api",
   "playlists": [
     {
@@ -138,6 +138,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "dbmc8y1yy0A",
+      "title": "Новый Курс В1. Урок 8",
+      "description": "Практикуем перевод с русского на польский. Визуализированные и озвученные носителями языка польские тексты, диалоги с переводом по фразам.\n\nПаузы между фразами даны специально для того, чтобы успеть повторить польскую фразу вслух.\n\nТеорию, грамматические пояснения и задания к тексту урока, а также упражнения для закрепления материала найдёте на БЕСПЛАТНОМ образовательном портале: http://www.polskijazyk.pl.\n\nВсе тексты этого видео (и всех остальных) на Boosty: https://boosty.to/polskijwsluh",
+      "publishedAt": "2026-11-29T07:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/dbmc8y1yy0A/hqdefault.jpg",
+      "category": "B1",
+      "duration": "PT6M1S",
+      "playlistIds": [
+        "PLEtjvrezBaNc"
+      ]
+    },
     {
       "id": "KjMz_q1zvos",
       "title": "Новый Курс В1. Урок 8 (облегченный)",
