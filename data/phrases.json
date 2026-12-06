@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:11:50.406788+00:00",
+  "updatedAt": "2026-12-06T20:56:12.910416+00:00",
   "source": "public-youtube-caption-tracks",
   "byVideo": {
     "cmcowQhXyB4": {
@@ -2939,6 +2939,10 @@
     }
   },
   "diagnostics": {
+    "kXTn_IM_yNM": {
+      "status": "missing",
+      "detail": "unavailable"
+    },
     "yqk6iyInKzk": {
       "status": "missing",
       "detail": "unavailable"
@@ -3032,10 +3036,6 @@
       "detail": "unavailable"
     },
     "aCUlYCga1LA": {
-      "status": "missing",
-      "detail": "unavailable"
-    },
-    "cmcowQhXyB4": {
       "status": "missing",
       "detail": "unavailable"
     }
