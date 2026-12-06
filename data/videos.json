@@ -1,7 +1,7 @@
 {
   "channelId": "UCVyi18vZGibg4Uu4zlBHTIA",
   "channelUrl": "https://www.youtube.com/@polskij-wsluh",
-  "updatedAt": "2026-12-06T02:24:21.963122+00:00",
+  "updatedAt": "2026-12-06T12:06:09.291902+00:00",
   "source": "youtube-data-api",
   "playlists": [
     {
@@ -138,6 +138,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "kXTn_IM_yNM",
+      "title": "61 \"Житейские Истории На Польском\" Помогут Заговорить. Метод Многократных Повторений (Зубрёжка)",
+      "description": "Тексты этого видео и всех остальных видео с канала \"Польский вслух\" выложены на Boosty: https://boosty.to/polskijwsluh\n\nПОЛЬСКИЙ ДО АВТОМАТИЗМА. МАТРИЧНЫЙ МЕТОД: https://www.youtube.com/@POLSKMATMET/featured\n\nКто учит польский, тот молодец.",
+      "publishedAt": "2026-12-06T07:30:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/kXTn_IM_yNM/hqdefault.jpg",
+      "category": "practice",
+      "duration": "PT52M18S",
+      "playlistIds": [
+        "PLNW7xY7pxJrVg6ur4pRzqklP6LJz3RX1t"
+      ]
+    },
     {
       "id": "yqk6iyInKzk",
       "title": "Новый Курс В1. Урок 8. Доскональная Отработка",
