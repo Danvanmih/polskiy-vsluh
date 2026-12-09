@@ -1,7 +1,7 @@
 {
   "channelId": "UCVyi18vZGibg4Uu4zlBHTIA",
   "channelUrl": "https://www.youtube.com/@polskij-wsluh",
-  "updatedAt": "2026-12-08T15:37:18.993786+00:00",
+  "updatedAt": "2026-12-09T01:54:38.273214+00:00",
   "source": "youtube-data-api",
   "playlists": [
     {
@@ -265,7 +265,7 @@
       "publishedAt": "2026-11-01T07:00:24Z",
       "thumbnail": "https://i.ytimg.com/vi/N1fl11CryPs/hqdefault.jpg",
       "category": "practice",
-      "duration": "PT27M49S",
+      "duration": "PT27M50S",
       "playlistIds": [
         "PLEtjvrezBaNc"
       ]
