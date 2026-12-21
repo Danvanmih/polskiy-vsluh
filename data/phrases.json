@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:56:26.656742+00:00",
+  "updatedAt": "2026-12-21T06:20:12.078433+00:00",
   "source": "public-youtube-caption-tracks",
   "byVideo": {
     "cmcowQhXyB4": {
@@ -3218,9 +3218,8 @@
       "detail": "unavailable"
     },
     "ZAmY6Jk0Etg": {
-      "status": "ok",
-      "count": 40,
-      "kind": "auto-yt-dlp"
+      "status": "missing",
+      "detail": "unavailable"
     },
     "K9zSSLPSiWo": {
       "status": "missing",
