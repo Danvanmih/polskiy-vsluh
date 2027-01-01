@@ -1,7 +1,7 @@
 {
   "channelId": "UCVyi18vZGibg4Uu4zlBHTIA",
   "channelUrl": "https://www.youtube.com/@polskij-wsluh",
-  "updatedAt": "2027-01-01T02:48:51.300446+00:00",
+  "updatedAt": "2027-01-01T11:18:08.989260+00:00",
   "source": "youtube-data-api",
   "playlists": [
     {
@@ -138,6 +138,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "OlU87JLXcTc",
+      "title": "Новый Курс В1. Урок 10",
+      "description": "Практикуем перевод с русского на польский. Визуализированные и озвученные носителями языка польские тексты, диалоги с переводом по фразам.\n\nПаузы между фразами даны специально для того, чтобы успеть повторить польскую фразу вслух.\n\nТеорию, грамматические пояснения и задания к тексту урока, а также упражнения для закрепления материала найдёте на БЕСПЛАТНОМ образовательном портале: http://www.polskijazyk.pl.\n\nВсе тексты этого видео (и всех остальных) на Boosty: https://boosty.to/polskijwsluh",
+      "publishedAt": "2027-01-01T10:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/OlU87JLXcTc/hqdefault.jpg",
+      "category": "B1",
+      "duration": "PT10M30S",
+      "playlistIds": [
+        "PLEtjvrezBaNc"
+      ]
+    },
     {
       "id": "DI14L3m8yzQ",
       "title": "Новый Курс В1. Урок 10 (облегченный)",
